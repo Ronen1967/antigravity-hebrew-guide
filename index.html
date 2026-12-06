@@ -3,10 +3,10 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>מדריך אינטראקטיבי ל-Google Antigravity בעברית</title>
-  <meta name="description" content="מדריך אינטראקטיבי מלא בעברית ללימוד Google Antigravity: עבודה עם סוכנים אוטונומיים, Artifacts, פקודות Slash, Skills, בונה פרומפטים ובוחן ידע." />
-  <meta property="og:title" content="מדריך אינטראקטיבי ל-Google Antigravity בעברית" />
-  <meta property="og:description" content="למד לעבוד נכון עם Google Antigravity — משיעורים מעשיים ופקודות Slash ועד בונה פרומפטים ובוחן ידע." />
+  <title>מדריך Google Antigravity בעברית — ללא צורך בידע בתיכנות</title>
+  <meta name="description" content="קורס אינטראקטיבי מורחב בעברית ללימוד Google Antigravity לאנשים ללא רקע בתיכנות: הסברים פשוטים, אנלוגיות מהחיים, מילון מושגים, בונה בקשות ובוחן תרגול." />
+  <meta property="og:title" content="מדריך Google Antigravity בעברית — ללא צורך בידע בתיכנות" />
+  <meta property="og:description" content="למד איך להפוך רעיונות לאתרים וכלים אמיתיים עם Google Antigravity בעברית פשוטה — גם אם מעולם לא כתבת שורת קוד." />
   <meta property="og:type" content="website" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -22,13 +22,14 @@
     <div class="container header-inner">
       <a href="#top" class="brand">
         <span class="brand-mark" aria-hidden="true">AG</span>
-        <span>המדריך ל-Google Antigravity</span>
+        <span>מדריך Antigravity למתחילים</span>
       </a>
 
       <nav class="nav-links" aria-label="ניווט ראשי">
         <a href="#curriculum">מסלול לימוד</a>
-        <a href="#commands">פקודות Slash</a>
-        <a href="#prompt-builder">בונה פרומפטים</a>
+        <a href="#glossary">מילון מושגים</a>
+        <a href="#commands">פקודות קיצור</a>
+        <a href="#prompt-builder">בונה בקשות</a>
         <a href="#quiz">בחן את עצמך</a>
         <a href="#faq">שאלות נפוצות</a>
       </nav>
@@ -43,6 +44,17 @@
         </button>
       </div>
     </div>
+
+    <nav class="mobile-nav" aria-label="ניווט מהיר למובייל">
+      <div class="container mobile-nav-inner">
+        <a href="#curriculum">שיעורים</a>
+        <a href="#glossary">מילון מושגים</a>
+        <a href="#commands">פקודות קיצור</a>
+        <a href="#prompt-builder">בונה בקשות</a>
+        <a href="#quiz">בוחן</a>
+        <a href="#faq">שאלות נפוצות</a>
+      </div>
+    </nav>
   </header>
 
   <main id="top">
@@ -50,30 +62,31 @@
     <section class="hero">
       <div class="container hero-grid">
         <div>
-          <div class="hero-eyebrow">מדריך מעשי ואינטראקטיבי בעברית</div>
-          <h1>למד לעבוד עם Google Antigravity כמו מפתח אג'נטי</h1>
+          <div class="hero-eyebrow">קורס אינטראקטיבי בעברית · ללא צורך בשום רקע בתיכנות</div>
+          <h1>להפוך רעיונות לאתרים וכלים אמיתיים — גם בלי לדעת שורת קוד אחת</h1>
           <p class="hero-lead">
-            Google Antigravity היא סביבת פיתוח מבוססת סוכני AI שיודעת לתכנן, לכתוב קוד, להריץ פקודות בטרמינל,
-            לבדוק אתרים בדפדפן ולדחוף שינויים ל-GitHub. המדריך הזה מרכז 6 שיעורים קצרים, דוגמאות פרומפטים,
-            בונה פרומפטים אינטראקטיבי ובוחן ידע.
+            <strong>Google Antigravity</strong> הוא כמו עוזר אישי וצוות טכני במקום אחד: אתם מסבירים לו בעברית פשוטה מה תרצו לבנות
+            — אתר לעסק, מחשבון תקציב, דף להזמנת אירוע או כלי שמסדר לכם את העבודה — והוא מתכנן, בונה, בודק שהכול עובד
+            ומראה לכם תוצאה חיה. הקורס הזה נכתב במיוחד לאנשים ללא רקע טכני, עם הסברים מורחבים, אנלוגיות מהחיים ודוגמאות מוכנות.
           </p>
           <div class="hero-cta">
             <a href="#curriculum" class="btn btn-primary">התחל בשיעור הראשון</a>
-            <a href="#prompt-builder" class="btn btn-secondary">פתח את בונה הפרומפטים</a>
+            <a href="#glossary" class="btn btn-secondary">הצץ במילון המושגים</a>
+            <a href="#prompt-builder" class="btn btn-secondary">נסה את בונה הבקשות</a>
           </div>
         </div>
 
-        <aside class="hero-summary-card" aria-label="מה לומדים במדריך">
-          <h2>מה תשיג בסיום המדריך?</h2>
+        <aside class="hero-summary-card" aria-label="מה לומדים בקורס">
+          <h2>מה תדע לעשות בסיום הקורס?</h2>
           <ul class="checklist">
-            <li><span class="check-dot" aria-hidden="true">✓</span> הבנה ברורה של ההבדל בין צ'אט רגיל לפיתוח אג'נטי</li>
-            <li><span class="check-dot" aria-hidden="true">✓</span> עבודה מסודרת עם Artifacts, תוכניות עבודה ואימות תוצאות</li>
-            <li><span class="check-dot" aria-hidden="true">✓</span> שליטה בפקודות Slash, סוכני משנה (Subagents) ו-Skills</li>
-            <li><span class="check-dot" aria-hidden="true">✓</span> כתיבת פרומפטים מדויקים שחוסכים סבבי תיקונים</li>
+            <li><span class="check-dot" aria-hidden="true">✓</span><span>להבין במילים פשוטות איך Antigravity עובד ומה אפשר לבנות איתו בלי קוד</span></li>
+            <li><span class="check-dot" aria-hidden="true">✓</span><span>לנסח בקשות ברורות בעברית יומיומית שמייצרות בדיוק את מה שדמיינת</span></li>
+            <li><span class="check-dot" aria-hidden="true">✓</span><span>להשתמש בפקודות קיצור חכמות (כמו <code dir="ltr">/grill-me</code> ו-<code dir="ltr">/plan</code>) כדי לא ללכת לאיבוד</span></li>
+            <li><span class="check-dot" aria-hidden="true">✓</span><span>לבדוק תוצאות, לשמור גרסאות, לפרסם אתר חי ולשמור על הפרטיות שלך</span></li>
           </ul>
           <div class="hero-progress-bar">
             <div class="progress-meta">
-              <span>התקדמות במסלול</span>
+              <span>ההתקדמות שלך בקורס</span>
               <span id="heroProgressLabel" dir="ltr">0%</span>
             </div>
             <div class="progress-track">
@@ -88,9 +101,12 @@
     <section id="curriculum" class="section">
       <div class="container">
         <div class="section-header">
-          <div class="section-kicker">שלב 1 — מסלול הלימוד</div>
-          <h2>6 שיעורים מעשיים להכרת Antigravity</h2>
-          <p>בחר שיעור מהתפריט, קרא את העקרונות והדוגמאות, וסמן כל שיעור כהושלם. ההתקדמות נשמרת אוטומטית בדפדפן.</p>
+          <div class="section-kicker">שלב 1 — מסלול הלימוד המורחב</div>
+          <h2>6 שיעורים מעשיים מאפס — שלב אחר שלב</h2>
+          <p>
+            בחר שיעור מהתפריט. כל שיעור כולל אנלוגיה פשוטה מהחיים, הסבר מפורט בעברית ברורה, מילון קצר למונחים שהופיעו בו,
+            דוגמאות ״פחות טוב מול מצוין״, תבנית מוכנה להעתקה ותרגיל קצר. ההתקדמות שלך נשמרת אוטומטית בדפדפן.
+          </p>
         </div>
 
         <div class="curriculum-layout">
@@ -100,23 +116,46 @@
       </div>
     </section>
 
+    <!-- Beginner Glossary -->
+    <section id="glossary" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">שלב 2 — בלי מילים מפחידות</div>
+          <h2>מילון מושגים במילים פשוטות</h2>
+          <p>
+            לפעמים Antigravity או מדריכים ברשת משתמשים במילים באנגלית מעולם המחשבים. לא צריך לזכור אותן בעל פה —
+            כאן תמצאו הסבר אנושי ודוגמה מהחיים לכל מונח שתפגשו.
+          </p>
+        </div>
+
+        <div class="filter-bar">
+          <input id="glossarySearch" type="search" class="search-input glossary-search" placeholder="חפש מושג בעברית או באנגלית (למשל: פרומפט, GitHub, באג)..." aria-label="חיפוש במילון המושגים" />
+        </div>
+
+        <div id="glossaryGrid" class="glossary-grid"></div>
+      </div>
+    </section>
+
     <!-- Slash Commands Explorer -->
     <section id="commands" class="section">
       <div class="container">
         <div class="section-header">
-          <div class="section-kicker">שלב 2 — פקודות מהירות</div>
-          <h2>פקודות Slash שכדאי להכיר</h2>
-          <p>פקודות קיצור שנותנות לסוכן הנחיית עבודה ברורה כבר בתחילת השיחה. סנן לפי מטרה או העתק דוגמה ישירות.</p>
+          <div class="section-kicker">שלב 3 — קיצורי דרך חכמים</div>
+          <h2>פקודות קיצור (Slash Commands) — ה״כפתורים״ שמכוונים את העוזר</h2>
+          <p>
+            פקודות שמתחילות בקו נטוי (<code dir="ltr">/</code>) אומרות ל-Antigravity איך לעבוד איתך כבר מהמשפט הראשון —
+            למשל לשאול אותך שאלות פשוטות לפני שמתחילים, להציג תוכנית מסודרת או לבדוק איך האתר נראה בדפדפן.
+          </p>
         </div>
 
         <div class="filter-bar">
           <div id="commandFilters" class="filter-pills" role="tablist" aria-label="סינון פקודות">
             <button type="button" class="filter-pill active" data-filter="all">הכול</button>
-            <button type="button" class="filter-pill" data-filter="planning">תכנון</button>
-            <button type="button" class="filter-pill" data-filter="execution">ביצוע ואוטומציה</button>
-            <button type="button" class="filter-pill" data-filter="browser">דפדפן ומחקר</button>
+            <button type="button" class="filter-pill" data-filter="planning">תכנון ומיקוד</button>
+            <button type="button" class="filter-pill" data-filter="execution">ביצוע ועבודה ארוכה</button>
+            <button type="button" class="filter-pill" data-filter="browser">בדיקה בדפדפן</button>
           </div>
-          <input id="commandSearch" type="search" class="search-input" placeholder="חפש פקודה או שימוש..." aria-label="חיפוש פקודה" />
+          <input id="commandSearch" type="search" class="search-input" placeholder="חפש פקודה או מטרה..." aria-label="חיפוש פקודה" />
         </div>
 
         <div id="commandsGrid" class="commands-grid"></div>
@@ -127,52 +166,70 @@
     <section id="prompt-builder" class="section">
       <div class="container">
         <div class="section-header">
-          <div class="section-kicker">שלב 3 — כלי מעשי</div>
-          <h2>בונה פרומפטים ל-Google Antigravity</h2>
-          <p>מלא את הפרטים למטה כדי להרכיב פרומפט חד, מובנה ומוכן להדבקה שגורם לסוכן לעבוד בדיוק לפי הציפיות שלך.</p>
+          <div class="section-kicker">שלב 4 — כלי עזר מעשי</div>
+          <h2>בונה בקשות (פרומפטים) בעברית פשוטה</h2>
+          <p>
+            לא יודע איך להתחיל לנסח בקשה? מלא כמה שדות פשוטים במילים שלך, והכלי ירכיב עבורך הודעה ברורה, מסודרת ומוכנה להדבקה
+            שתגרום ל-Antigravity להבין אותך מהניסיון הראשון.
+          </p>
         </div>
 
         <div class="builder-grid">
           <form id="promptForm" class="builder-form" onsubmit="return false;">
             <div class="field">
-              <label for="pbTaskType">סוג המשימה</label>
+              <label for="pbTaskType">1. מה תרצה ליצור או לעשות?</label>
               <select id="pbTaskType">
-                <option value="feature">בניית פיצ'ר חדש</option>
-                <option value="bug">איתור ותיקון באג</option>
-                <option value="ui">שיפור עיצוב ו-UI / RTL</option>
-                <option value="refactor">רפקטורינג ושיפור ביצועים</option>
-                <option value="tests">כתיבת בדיקות אוטומטיות</option>
+                <option value="website">אתר תדמית או דף נחיתה (לעסק, תחביב או אירוע)</option>
+                <option value="tool">כלי שימושי אישי (מחשבון, מעקב הוצאות, רשימת משימות)</option>
+                <option value="interactive">שאלון, מדריך אינטראקטיבי או דף הרשמה</option>
+                <option value="improve">שדרוג עיצוב ושיפור של דף או אתר קיים</option>
+                <option value="fix">תיקון תקלה או משהו שלא נראה טוב</option>
               </select>
             </div>
 
             <div class="field">
-              <label for="pbRepo">שם הריפו / תיקייה / טכנולוגיה</label>
-              <input id="pbRepo" type="text" placeholder="לדוגמה: React + Vite, Python Flask, או owner/repo" value="React + Vite + Flask" />
+              <label for="pbTopic">2. מה הנושא ולמי זה מיועד?</label>
+              <input id="pbTopic" type="text" placeholder="לדוגמה: אתר לקונדיטוריה הביתית שלי, או דף הזמנה ליום הולדת" value="דף נחיתה לעסק שלי לעוגות ביתיות בהזמנה אישית — עבור לקוחות מהאזור" />
             </div>
 
             <div class="field">
-              <label for="pbGoal">מה המטרה המדויקת?</label>
-              <textarea id="pbGoal" placeholder="תאר בקצרה מה צריך לקרות ואיך תדע שזה עובד...">הוספת פילטר חיפוש מהיר לטבלת המניות ושמירת הסינון ב-localStorage</textarea>
+              <label for="pbStyle">3. איזה סגנון ותחושה תרצה?</label>
+              <select id="pbStyle">
+                <option value="warm">חמים, אישי ומזמין</option>
+                <option value="clean">נקי, מודרני וקל לקריאה</option>
+                <option value="formal">מקצועי, רציני ומסודר</option>
+                <option value="playful">צבעוני, קליל ושמח</option>
+              </select>
             </div>
 
             <div class="field">
-              <label>דגשים ואילוצים (בחר מה שרלוונטי)</label>
+              <label for="pbGoal">4. מה בדיוק תרצה שיהיה בפנים? (תאר במילים שלך)</label>
+              <textarea id="pbGoal" placeholder="כתוב בפשטות מה חשוב לך שיופיע בדף או איך הכלי יעבוד...">הסבר קצר עליי, הצגה של 6 עוגות פופולריות עם תיאור ומחיר, מדור שאלות נפוצות, וכפתור בולט לשליחת הודעה בוואטסאפ</textarea>
+            </div>
+
+            <div class="field">
+              <label>5. כללי עבודה שנותנים לך שקט ושליטה</label>
               <div class="checkbox-row">
-                <label class="check-chip"><input type="checkbox" id="optPlan" checked /> הצג תוכנית לפני שינויים</label>
-                <label class="check-chip"><input type="checkbox" id="optVerify" checked /> אמת עם build / בדיקות</label>
-                <label class="check-chip"><input type="checkbox" id="optRtl" checked /> תמיכה מלאה ב-RTL ועברית</label>
-                <label class="check-chip"><input type="checkbox" id="optCommit" /> אל תבצע push ללא אישור</label>
+                <label class="check-chip"><input type="checkbox" id="optGrill" checked /> שאל אותי קודם שאלות להבהרה (<code dir="ltr">/grill-me</code>)</label>
+                <label class="check-chip"><input type="checkbox" id="optPlan" checked /> הצג תוכנית פשוטה בעברית לפני שמתחילים</label>
+                <label class="check-chip"><input type="checkbox" id="optSimple" checked /> הסבר הכול במילים פשוטות בלי מונחים טכניים</label>
+                <label class="check-chip"><input type="checkbox" id="optRtl" checked /> התאמה מלאה לעברית ולטלפון נייד</label>
+                <label class="check-chip"><input type="checkbox" id="optVerify" checked /> בדוק שכל הכפתורים והקישורים עובדים</label>
+                <label class="check-chip"><input type="checkbox" id="optAsk" checked /> אל תפרסם לאינטרנט לפני שאאשר</label>
               </div>
             </div>
           </form>
 
           <div class="builder-output">
             <div class="output-header">
-              <h3>הפרומפט המוכן להדבקה</h3>
-              <button id="copyPromptBtn" type="button" class="btn btn-primary btn-sm">העתק פרומפט</button>
+              <h3>ההודעה המוכנה להדבקה</h3>
+              <button id="copyPromptBtn" type="button" class="btn btn-primary btn-sm">העתק בקשה</button>
             </div>
             <div id="promptPreview" class="prompt-preview"></div>
             <div id="copyPromptFeedback" class="copy-feedback" aria-live="polite"></div>
+            <p class="builder-hint">
+              טיפ: לאחר שתקבל תשובה מ-Antigravity, תמיד אפשר להמשיך לשוחח איתו בחופשיות — למשל: ״תגדיל קצת את הכותרת״ או ״תשנה את הצבע לירוק עדין יותר״.
+            </p>
           </div>
         </div>
       </div>
@@ -182,9 +239,9 @@
     <section id="quiz" class="section">
       <div class="container">
         <div class="section-header">
-          <div class="section-kicker">שלב 4 — תרגול</div>
-          <h2>בחן את עצמך (6 תרחישים מעשיים)</h2>
-          <p>בדוק כמה טוב הפנמת את שיטות העבודה המומלצות ב-Google Antigravity.</p>
+          <div class="section-kicker">שלב 5 — תרגול מהחיים</div>
+          <h2>בחן את עצמך (6 מצבים מהיומיום)</h2>
+          <p>בלי שאלות קוד ובלי מבחן מלחיץ — רק 6 מצבים אמיתיים שיעזרו לך לוודא שאתה יודע איך להוציא את המקסימום מ-Antigravity.</p>
         </div>
 
         <div id="quizCard" class="quiz-card"></div>
@@ -195,33 +252,69 @@
     <section id="faq" class="section">
       <div class="container">
         <div class="section-header">
-          <div class="section-kicker">שאלות נפוצות</div>
-          <h2>תשובות קצרות לשאלות שחוזרות הכי הרבה</h2>
+          <div class="section-kicker">שאלות נפוצות למתחילים</div>
+          <h2>תשובות ברורות לשאלות שכולם שואלים בהתחלה</h2>
         </div>
 
         <div class="faq-list">
           <details class="faq-item">
-            <summary>האם כדאי לכתוב פרומפטים ל-Antigravity בעברית או באנגלית?</summary>
+            <summary>האם באמת אפשר לבנות אתרים וכלים בלי שום ידע בתיכנות?</summary>
             <div class="faq-body">
-              שתי השפות עובדות מצוין. אפשר לכתוב את כל ההנחיות בעברית, ורק לשמור על שמות קבצים, פונקציות, סימולים ופקודות באנגלית כדי למנוע אי-הבנות.
+              בהחלט כן. התפקיד שלך הוא להיות <strong>בעל הרעיון והלקוח</strong>: לדעת מה אתה רוצה להשיג, למי זה מיועד,
+              ואיך אתה רוצה שזה ייראה וירגיש. Google Antigravity מטפל בכל החלק הטכני מאחורי הקלעים. אם משהו לא נראה לך —
+              אתה פשוט אומר לו בעברית מה לשנות, בדיוק כמו שמדברים עם מעצב או בונה אתרים אנושי.
             </div>
           </details>
+
           <details class="faq-item">
-            <summary>מתי עדיף להשתמש ב-<code>/plan</code> לפני שהסוכן מתחיל לכתוב קוד?</summary>
+            <summary>מה עושים אם Antigravity כותב לי מונחים טכניים שאני לא מבין?</summary>
             <div class="faq-body">
-              בכל שינוי שנוגע ביותר מ-2–3 קבצים, משנה מבנה נתונים/API או דורש החלטות ארכיטקטוניות. תוכנית קצרה מראש חוסכת זמן ומונעת כיוון לא רצוי.
+              אין שום סיבה להתבייש או להרגיש אבוד. פשוט כתוב לו:
+              <strong>״אין לי רקע טכני — תסביר לי את מה שעשית ואת האפשרויות שלי בעברית פשוטה ובלי מונחים של מתכנתים.״</strong>
+              הוא מיד יתרגם הכול לשפה ברורה ויומיומית, וימשיך לדבר איתך בסגנון הזה.
             </div>
           </details>
+
           <details class="faq-item">
-            <summary>מה עושים אם צריך שהסוכן ישתמש במפתח API או טוקן סודי?</summary>
+            <summary>האם כדאי לכתוב ל-Antigravity בעברית או באנגלית?</summary>
             <div class="faq-body">
-              לעולם לא מדביקים סיסמאות או מפתחות API ישירות בצ'אט או בקוד שנשלח ל-GitHub. משתמשים במשתני סביבה (<code>.env</code> שלא נכנס ל-Git) או במנגנון ה-Credentials המאובטח של המערכת.
+              עברית עובדת מצוין! אתה יכול לכתוב את כל הבקשות, השאלות והתיקונים בעברית רגילה לגמרי. הדבר היחיד שנשאר באנגלית
+              הוא פקודות הקיצור שמתחילות בקו נטוי (כמו <code dir="ltr">/plan</code> או <code dir="ltr">/grill-me</code>), שאפשר פשוט להעתיק מהמדריך הזה.
             </div>
           </details>
+
           <details class="faq-item">
-            <summary>איך גורמים לסוכן לא רק לכתוב קוד אלא גם לוודא שהוא באמת עובד?</summary>
+            <summary>מה קורה אם עשיתי שינוי שלא אהבתי או שמשהו ״נשבר״? האם נהרס לי הכול?</summary>
             <div class="faq-body">
-              מוסיפים הגדרה ברורה של "מה נחשב הושלם" (Definition of Done): למשל "הרץ <code>npm run build</code> ו-<code>pytest</code> ודווח על התוצאות", או בדיקה חיה בדפדפן באמצעות סוכן הדפדפן.
+              ממש לא! זו אחת הדאגות הנפוצות ביותר אצל מתחילים, והבשורה הטובה היא שתמיד אפשר לחזור אחורה.
+              תוכל פשוט לכתוב: ״השינוי האחרון לא נראה טוב, תחזיר אותי לגרסה הקודמת״. ובנוסף, כששומרים פרויקט ב-GitHub,
+              נשמרת היסטוריה מלאה של כל הגרסאות — כמו ״מכונת זמן״ לכל העבודה שלך.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>מתי עדיף להשתמש ב-<code dir="ltr">/grill-me</code> ומתי ב-<code dir="ltr">/plan</code>?</summary>
+            <div class="faq-body">
+              <code dir="ltr">/grill-me</code> מושלם כשיש לך רעיון כללי ואתה עדיין לא סגור על כל הפרטים — Antigravity יראיין אותך
+              בשאלות קצרות ויעזור לך לחדד את הרעיון. <code dir="ltr">/plan</code> מושלם כשאתה כבר יודע מה אתה רוצה, אבל מדובר
+              במשימה גדולה ואתה רוצה לראות תוכנית מסודרת ולאשר אותה לפני שמתחילים לבצע שינויים.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>האם בטוח להדביק בצ׳אט סיסמאות, מספר כרטיס אשראי או מידע אישי רגיש?</summary>
+            <div class="faq-body">
+              <strong>לא.</strong> כלל זהב חשוב מאוד: לעולם אל תדביק בצ׳אט סיסמאות אישיות, פרטי אשראי, תעודת זהות או מפתחות גישה פרטיים.
+              כמו כן, לפני שמפרסמים אתר לאינטרנט (במיוחד ב-GitHub ציבורי), ודא שאין בתוכו פרטים אישיים שאתה לא רוצה שכל העולם יראה.
+            </div>
+          </details>
+
+          <details class="faq-item">
+            <summary>איך מראים לאחרים את מה שבניתי (למשל לשלוח קישור בוואטסאפ)?</summary>
+            <div class="faq-body">
+              אפשר לבקש מ-Antigravity לפרסם את האתר דרך שירות חינמי כמו <strong>GitHub Pages</strong>.
+              בסוף התהליך תקבל כתובת אינטרנט רגילה (כמו <code dir="ltr">https://username.github.io/site</code>) שאפשר לפתוח מכל טלפון
+              או מחשב ולשלוח בוואטסאפ, במייל או ברשתות החברתיות.
             </div>
           </details>
         </div>
@@ -231,7 +324,7 @@
 
   <footer class="site-footer">
     <div class="container footer-inner">
-      <span>נבנה כמדריך אינטראקטיבי פתוח בעברית ללימוד Google Antigravity.</span>
+      <span>קורס אינטראקטיבי פתוח בעברית ללימוד Google Antigravity — מותאם במיוחד למתחילים ללא רקע בתיכנות.</span>
       <a href="https://github.com/Ronen1967/antigravity-hebrew-guide" target="_blank" rel="noopener noreferrer" dir="ltr">
         GitHub: Ronen1967/antigravity-hebrew-guide
       </a>
