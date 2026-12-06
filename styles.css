@@ -84,6 +84,18 @@ a:hover {
   text-decoration: underline;
 }
 
+code {
+  font-family: var(--font-mono);
+  font-size: 0.85em;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  padding: 1px 6px;
+  border-radius: 5px;
+  color: var(--text);
+  white-space: nowrap;
+  display: inline-block;
+}
+
 button,
 input,
 select,
@@ -122,7 +134,7 @@ textarea {
   position: sticky;
   top: 0;
   z-index: 50;
-  background: color-mix(in srgb, var(--bg) 90%, transparent);
+  background: color-mix(in srgb, var(--bg) 92%, transparent);
   backdrop-filter: blur(12px);
   border-bottom: 1px solid var(--border);
 }
@@ -132,7 +144,7 @@ textarea {
   align-items: center;
   justify-content: space-between;
   gap: 16px;
-  min-height: 68px;
+  min-height: 66px;
 }
 
 .brand {
@@ -141,7 +153,7 @@ textarea {
   gap: 10px;
   color: var(--text);
   font-weight: 800;
-  font-size: 1.05rem;
+  font-size: 1.02rem;
   letter-spacing: -0.01em;
 }
 
@@ -159,22 +171,23 @@ textarea {
   align-items: center;
   justify-content: center;
   font-weight: 900;
-  font-size: 0.95rem;
+  font-size: 0.92rem;
   font-family: var(--font-mono);
+  flex-shrink: 0;
 }
 
 .nav-links {
   display: flex;
   align-items: center;
-  gap: 6px;
+  gap: 4px;
   flex-wrap: wrap;
 }
 
 .nav-links a {
   color: var(--text-secondary);
   font-weight: 600;
-  font-size: 0.92rem;
-  padding: 6px 12px;
+  font-size: 0.9rem;
+  padding: 6px 10px;
   border-radius: var(--radius-sm);
   transition: background-color 0.15s ease, color 0.15s ease;
 }
@@ -183,6 +196,36 @@ textarea {
   background: var(--bg-subtle);
   color: var(--text);
   text-decoration: none;
+}
+
+.mobile-nav {
+  display: none;
+  border-top: 1px solid var(--border);
+  background: var(--bg-elevated);
+}
+
+.mobile-nav-inner {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+
+.mobile-nav-inner a {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--text-secondary);
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  padding: 4px 10px;
+  border-radius: 999px;
+  text-decoration: none;
+}
+
+.mobile-nav-inner a:hover {
+  color: var(--accent);
+  border-color: var(--accent);
 }
 
 .header-actions {
@@ -550,14 +593,122 @@ textarea {
 .lesson-intro {
   margin: 0 0 22px;
   color: var(--text-secondary);
+  font-size: 1.04rem;
+  line-height: 1.8;
+}
+
+/* Analogy Box */
+.analogy-box {
+  background: var(--accent-soft);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 18px 20px;
+  margin: 0 0 24px;
+}
+
+.analogy-kicker {
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: var(--accent);
+  margin-bottom: 6px;
+  letter-spacing: 0.02em;
+}
+
+.analogy-box h4 {
+  margin: 0 0 6px;
   font-size: 1.02rem;
+  font-weight: 800;
+  color: var(--text);
+}
+
+.analogy-box p {
+  margin: 0;
+  font-size: 0.94rem;
+  line-height: 1.75;
+  color: var(--text-secondary);
+}
+
+/* Expanded Deep-Dive Sections */
+.lesson-deep-dive {
+  display: grid;
+  gap: 20px;
+  margin-bottom: 26px;
+}
+
+.deep-section {
+  padding-bottom: 18px;
+  border-bottom: 1px solid var(--border);
+}
+
+.deep-section:last-child {
+  padding-bottom: 0;
+  border-bottom: none;
+}
+
+.lesson-section-title {
+  margin: 0 0 10px;
+  font-size: 1.12rem;
+  font-weight: 800;
+  color: var(--text);
+  letter-spacing: -0.01em;
+}
+
+.deep-section p {
+  margin: 0 0 10px;
+  font-size: 0.96rem;
+  line-height: 1.8;
+  color: var(--text-secondary);
+}
+
+.deep-section p:last-child {
+  margin-bottom: 0;
+}
+
+.steps-list {
+  margin: 12px 0 0;
+  padding: 0;
+  list-style: none;
+  display: grid;
+  gap: 10px;
+}
+
+.steps-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 12px 14px;
+  font-size: 0.93rem;
+  line-height: 1.7;
+  color: var(--text-secondary);
+}
+
+.step-num {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: var(--accent);
+  color: #ffffff;
+  font-size: 0.8rem;
+  font-weight: 800;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 2px;
+}
+
+.steps-list strong {
+  color: var(--text);
 }
 
 .lesson-points {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
   gap: 14px;
-  margin-bottom: 24px;
+  margin: 12px 0 24px;
 }
 
 .point-card {
@@ -576,15 +727,112 @@ textarea {
 .point-card p {
   margin: 0;
   font-size: 0.9rem;
+  line-height: 1.65;
   color: var(--text-secondary);
 }
 
+/* Mini Terms in Lesson */
+.lesson-terms {
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 18px;
+  margin: 22px 0;
+}
+
+.lesson-terms-title {
+  margin: 0 0 12px;
+  font-size: 0.96rem;
+  font-weight: 800;
+  color: var(--text);
+}
+
+.lesson-terms-list {
+  display: grid;
+  gap: 10px;
+}
+
+.lesson-term-row {
+  font-size: 0.9rem;
+  line-height: 1.65;
+  color: var(--text-secondary);
+  padding-top: 10px;
+  border-top: 1px solid var(--border);
+}
+
+.lesson-term-row:first-child {
+  padding-top: 0;
+  border-top: none;
+}
+
+.lesson-term-row strong {
+  color: var(--text);
+}
+
+.term-en {
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+  color: var(--accent);
+  background: var(--accent-soft);
+  padding: 1px 7px;
+  border-radius: 5px;
+  margin-inline: 6px;
+  display: inline-block;
+}
+
 /* Comparison Before/After */
+.compare-wrapper {
+  margin: 22px 0;
+}
+
 .compare-grid {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 14px;
+}
+
+.compare-why {
+  margin-top: 10px;
+  padding: 12px 15px;
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  font-size: 0.9rem;
+  color: var(--text-secondary);
+}
+
+.compare-why strong {
+  color: var(--text);
+}
+
+/* Practice Exercise Box */
+.exercise-box {
+  background: var(--success-soft);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 18px 20px;
   margin: 20px 0;
+}
+
+.exercise-kicker {
+  font-size: 0.78rem;
+  font-weight: 800;
+  color: var(--success);
+  margin-bottom: 6px;
+}
+
+.exercise-box h4 {
+  margin: 0 0 6px;
+  font-size: 1rem;
+  font-weight: 800;
+  color: var(--text);
+}
+
+.exercise-box p {
+  margin: 0;
+  font-size: 0.93rem;
+  line-height: 1.7;
+  color: var(--text-secondary);
 }
 
 .compare-box {
@@ -834,7 +1082,7 @@ textarea {
   margin-bottom: 0;
 }
 
-.field label {
+.field > label {
   display: block;
   font-size: 0.88rem;
   font-weight: 700;
@@ -866,26 +1114,35 @@ textarea {
 }
 
 .checkbox-row {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 10px;
+  display: grid;
+  gap: 8px;
 }
 
 .check-chip {
-  display: inline-flex;
+  display: flex;
   align-items: center;
-  gap: 6px;
+  justify-content: flex-start;
+  gap: 8px;
+  width: 100%;
   background: var(--bg-subtle);
   border: 1px solid var(--border);
   border-radius: var(--radius-sm);
-  padding: 6px 10px;
-  font-size: 0.84rem;
+  padding: 8px 12px;
+  font-size: 0.86rem;
+  font-weight: 600;
+  color: var(--text);
   cursor: pointer;
+  transition: border-color 0.15s ease, background-color 0.15s ease;
+}
+
+.check-chip:hover {
+  border-color: var(--border-strong);
 }
 
 .check-chip input {
   width: auto;
   margin: 0;
+  flex-shrink: 0;
 }
 
 .output-header {
@@ -1049,6 +1306,95 @@ textarea {
   font-size: 0.94rem;
 }
 
+/* Glossary */
+.glossary-search {
+  width: 100%;
+  max-width: 460px;
+}
+
+.glossary-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 16px;
+}
+
+.glossary-card {
+  background: var(--bg-elevated);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  box-shadow: var(--shadow-sm);
+}
+
+.glossary-card-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.glossary-card h3 {
+  margin: 0;
+  font-size: 1.04rem;
+  font-weight: 800;
+  color: var(--text);
+}
+
+.glossary-en {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  font-weight: 700;
+  color: var(--accent);
+  background: var(--accent-soft);
+  padding: 3px 9px;
+  border-radius: 6px;
+}
+
+.glossary-meaning {
+  margin: 0;
+  font-size: 0.92rem;
+  line-height: 1.7;
+  color: var(--text-secondary);
+}
+
+.glossary-example {
+  margin: 0;
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+  background: var(--bg-subtle);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  padding: 9px 12px;
+}
+
+.glossary-example strong {
+  color: var(--text);
+}
+
+/* Command When-to-use & Builder Hint */
+.command-when {
+  margin: 10px 0 0;
+  font-size: 0.86rem;
+  color: var(--text-muted);
+  line-height: 1.6;
+}
+
+.command-when strong {
+  color: var(--text);
+}
+
+.builder-hint {
+  margin: 12px 0 0;
+  font-size: 0.85rem;
+  line-height: 1.65;
+  color: var(--text-muted);
+}
+
 /* Footer */
 .site-footer {
   padding: 36px 0;
@@ -1066,6 +1412,13 @@ textarea {
 }
 
 /* Responsive */
+.hero-grid > *,
+.curriculum-layout > *,
+.builder-grid > *,
+.compare-grid > * {
+  min-width: 0;
+}
+
 @media (max-width: 900px) {
   .hero-grid,
   .curriculum-layout,
@@ -1082,6 +1435,10 @@ textarea {
 
   .nav-links {
     display: none;
+  }
+
+  .mobile-nav {
+    display: block;
   }
 }
 
