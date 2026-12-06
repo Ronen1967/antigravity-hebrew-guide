@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>מדריך אינטראקטיבי ל-Google Antigravity בעברית</title>
+  <meta name="description" content="מדריך אינטראקטיבי מלא בעברית ללימוד Google Antigravity: עבודה עם סוכנים אוטונומיים, Artifacts, פקודות Slash, Skills, בונה פרומפטים ובוחן ידע." />
+  <meta property="og:title" content="מדריך אינטראקטיבי ל-Google Antigravity בעברית" />
+  <meta property="og:description" content="למד לעבוד נכון עם Google Antigravity — משיעורים מעשיים ופקודות Slash ועד בונה פרומפטים ובוחן ידע." />
+  <meta property="og:type" content="website" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Heebo:wght@400;500;600;700;800;900&family=JetBrains+Mono:wght@500;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="reading-progress" aria-hidden="true">
+    <div id="readingProgressFill" class="reading-progress-fill"></div>
+  </div>
+
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#top" class="brand">
+        <span class="brand-mark" aria-hidden="true">AG</span>
+        <span>המדריך ל-Google Antigravity</span>
+      </a>
+
+      <nav class="nav-links" aria-label="ניווט ראשי">
+        <a href="#curriculum">מסלול לימוד</a>
+        <a href="#commands">פקודות Slash</a>
+        <a href="#prompt-builder">בונה פרומפטים</a>
+        <a href="#quiz">בחן את עצמך</a>
+        <a href="#faq">שאלות נפוצות</a>
+      </nav>
+
+      <div class="header-actions">
+        <div class="progress-pill" aria-live="polite">
+          <span>התקדמות:</span>
+          <strong id="headerProgressText" dir="ltr">0/6</strong>
+        </div>
+        <button id="themeToggle" class="icon-btn" type="button" aria-label="החלף מצב תצוגה בהיר/כהה" title="מצב בהיר / כהה">
+          <span id="themeIcon" aria-hidden="true">☾</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="hero-eyebrow">מדריך מעשי ואינטראקטיבי בעברית</div>
+          <h1>למד לעבוד עם Google Antigravity כמו מפתח אג'נטי</h1>
+          <p class="hero-lead">
+            Google Antigravity היא סביבת פיתוח מבוססת סוכני AI שיודעת לתכנן, לכתוב קוד, להריץ פקודות בטרמינל,
+            לבדוק אתרים בדפדפן ולדחוף שינויים ל-GitHub. המדריך הזה מרכז 6 שיעורים קצרים, דוגמאות פרומפטים,
+            בונה פרומפטים אינטראקטיבי ובוחן ידע.
+          </p>
+          <div class="hero-cta">
+            <a href="#curriculum" class="btn btn-primary">התחל בשיעור הראשון</a>
+            <a href="#prompt-builder" class="btn btn-secondary">פתח את בונה הפרומפטים</a>
+          </div>
+        </div>
+
+        <aside class="hero-summary-card" aria-label="מה לומדים במדריך">
+          <h2>מה תשיג בסיום המדריך?</h2>
+          <ul class="checklist">
+            <li><span class="check-dot" aria-hidden="true">✓</span> הבנה ברורה של ההבדל בין צ'אט רגיל לפיתוח אג'נטי</li>
+            <li><span class="check-dot" aria-hidden="true">✓</span> עבודה מסודרת עם Artifacts, תוכניות עבודה ואימות תוצאות</li>
+            <li><span class="check-dot" aria-hidden="true">✓</span> שליטה בפקודות Slash, סוכני משנה (Subagents) ו-Skills</li>
+            <li><span class="check-dot" aria-hidden="true">✓</span> כתיבת פרומפטים מדויקים שחוסכים סבבי תיקונים</li>
+          </ul>
+          <div class="hero-progress-bar">
+            <div class="progress-meta">
+              <span>התקדמות במסלול</span>
+              <span id="heroProgressLabel" dir="ltr">0%</span>
+            </div>
+            <div class="progress-track">
+              <div id="heroProgressFill" class="progress-bar-fill"></div>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Curriculum -->
+    <section id="curriculum" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">שלב 1 — מסלול הלימוד</div>
+          <h2>6 שיעורים מעשיים להכרת Antigravity</h2>
+          <p>בחר שיעור מהתפריט, קרא את העקרונות והדוגמאות, וסמן כל שיעור כהושלם. ההתקדמות נשמרת אוטומטית בדפדפן.</p>
+        </div>
+
+        <div class="curriculum-layout">
+          <aside id="lessonNav" class="lesson-nav" aria-label="רשימת שיעורים"></aside>
+          <article id="lessonStage" class="lesson-stage" aria-live="polite"></article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slash Commands Explorer -->
+    <section id="commands" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">שלב 2 — פקודות מהירות</div>
+          <h2>פקודות Slash שכדאי להכיר</h2>
+          <p>פקודות קיצור שנותנות לסוכן הנחיית עבודה ברורה כבר בתחילת השיחה. סנן לפי מטרה או העתק דוגמה ישירות.</p>
+        </div>
+
+        <div class="filter-bar">
+          <div id="commandFilters" class="filter-pills" role="tablist" aria-label="סינון פקודות">
+            <button type="button" class="filter-pill active" data-filter="all">הכול</button>
+            <button type="button" class="filter-pill" data-filter="planning">תכנון</button>
+            <button type="button" class="filter-pill" data-filter="execution">ביצוע ואוטומציה</button>
+            <button type="button" class="filter-pill" data-filter="browser">דפדפן ומחקר</button>
+          </div>
+          <input id="commandSearch" type="search" class="search-input" placeholder="חפש פקודה או שימוש..." aria-label="חיפוש פקודה" />
+        </div>
+
+        <div id="commandsGrid" class="commands-grid"></div>
+      </div>
+    </section>
+
+    <!-- Interactive Prompt Builder -->
+    <section id="prompt-builder" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">שלב 3 — כלי מעשי</div>
+          <h2>בונה פרומפטים ל-Google Antigravity</h2>
+          <p>מלא את הפרטים למטה כדי להרכיב פרומפט חד, מובנה ומוכן להדבקה שגורם לסוכן לעבוד בדיוק לפי הציפיות שלך.</p>
+        </div>
+
+        <div class="builder-grid">
+          <form id="promptForm" class="builder-form" onsubmit="return false;">
+            <div class="field">
+              <label for="pbTaskType">סוג המשימה</label>
+              <select id="pbTaskType">
+                <option value="feature">בניית פיצ'ר חדש</option>
+                <option value="bug">איתור ותיקון באג</option>
+                <option value="ui">שיפור עיצוב ו-UI / RTL</option>
+                <option value="refactor">רפקטורינג ושיפור ביצועים</option>
+                <option value="tests">כתיבת בדיקות אוטומטיות</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="pbRepo">שם הריפו / תיקייה / טכנולוגיה</label>
+              <input id="pbRepo" type="text" placeholder="לדוגמה: React + Vite, Python Flask, או owner/repo" value="React + Vite + Flask" />
+            </div>
+
+            <div class="field">
+              <label for="pbGoal">מה המטרה המדויקת?</label>
+              <textarea id="pbGoal" placeholder="תאר בקצרה מה צריך לקרות ואיך תדע שזה עובד...">הוספת פילטר חיפוש מהיר לטבלת המניות ושמירת הסינון ב-localStorage</textarea>
+            </div>
+
+            <div class="field">
+              <label>דגשים ואילוצים (בחר מה שרלוונטי)</label>
+              <div class="checkbox-row">
+                <label class="check-chip"><input type="checkbox" id="optPlan" checked /> הצג תוכנית לפני שינויים</label>
+                <label class="check-chip"><input type="checkbox" id="optVerify" checked /> אמת עם build / בדיקות</label>
+                <label class="check-chip"><input type="checkbox" id="optRtl" checked /> תמיכה מלאה ב-RTL ועברית</label>
+                <label class="check-chip"><input type="checkbox" id="optCommit" /> אל תבצע push ללא אישור</label>
+              </div>
+            </div>
+          </form>
+
+          <div class="builder-output">
+            <div class="output-header">
+              <h3>הפרומפט המוכן להדבקה</h3>
+              <button id="copyPromptBtn" type="button" class="btn btn-primary btn-sm">העתק פרומפט</button>
+            </div>
+            <div id="promptPreview" class="prompt-preview"></div>
+            <div id="copyPromptFeedback" class="copy-feedback" aria-live="polite"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Quiz -->
+    <section id="quiz" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">שלב 4 — תרגול</div>
+          <h2>בחן את עצמך (6 תרחישים מעשיים)</h2>
+          <p>בדוק כמה טוב הפנמת את שיטות העבודה המומלצות ב-Google Antigravity.</p>
+        </div>
+
+        <div id="quizCard" class="quiz-card"></div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section">
+      <div class="container">
+        <div class="section-header">
+          <div class="section-kicker">שאלות נפוצות</div>
+          <h2>תשובות קצרות לשאלות שחוזרות הכי הרבה</h2>
+        </div>
+
+        <div class="faq-list">
+          <details class="faq-item">
+            <summary>האם כדאי לכתוב פרומפטים ל-Antigravity בעברית או באנגלית?</summary>
+            <div class="faq-body">
+              שתי השפות עובדות מצוין. אפשר לכתוב את כל ההנחיות בעברית, ורק לשמור על שמות קבצים, פונקציות, סימולים ופקודות באנגלית כדי למנוע אי-הבנות.
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>מתי עדיף להשתמש ב-<code>/plan</code> לפני שהסוכן מתחיל לכתוב קוד?</summary>
+            <div class="faq-body">
+              בכל שינוי שנוגע ביותר מ-2–3 קבצים, משנה מבנה נתונים/API או דורש החלטות ארכיטקטוניות. תוכנית קצרה מראש חוסכת זמן ומונעת כיוון לא רצוי.
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>מה עושים אם צריך שהסוכן ישתמש במפתח API או טוקן סודי?</summary>
+            <div class="faq-body">
+              לעולם לא מדביקים סיסמאות או מפתחות API ישירות בצ'אט או בקוד שנשלח ל-GitHub. משתמשים במשתני סביבה (<code>.env</code> שלא נכנס ל-Git) או במנגנון ה-Credentials המאובטח של המערכת.
+            </div>
+          </details>
+          <details class="faq-item">
+            <summary>איך גורמים לסוכן לא רק לכתוב קוד אלא גם לוודא שהוא באמת עובד?</summary>
+            <div class="faq-body">
+              מוסיפים הגדרה ברורה של "מה נחשב הושלם" (Definition of Done): למשל "הרץ <code>npm run build</code> ו-<code>pytest</code> ודווח על התוצאות", או בדיקה חיה בדפדפן באמצעות סוכן הדפדפן.
+            </div>
+          </details>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <span>נבנה כמדריך אינטראקטיבי פתוח בעברית ללימוד Google Antigravity.</span>
+      <a href="https://github.com/Ronen1967/antigravity-hebrew-guide" target="_blank" rel="noopener noreferrer" dir="ltr">
+        GitHub: Ronen1967/antigravity-hebrew-guide
+      </a>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
